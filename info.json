@@ -1,0 +1,12 @@
+{
+	"name": "load-spreader",
+	"version": "1.0.0",
+	"title": "Load Spreader",
+	"author": "SirPuck",
+	"homepage": "https://discord.gg/DBW37M34NX",
+	"contact": "Discord : puke0417",
+	"dependencies": ["base  >= 2.0.73"],
+	"description": "A library containing utilities to help spread the load of processing tasks over multiple ticks.",
+	"factorio_version": "2.0",
+	"licence": "Attribution-NonCommercial-ShareAlike 4.0 International"
+}
